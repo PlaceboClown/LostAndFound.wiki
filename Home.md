@@ -1,7 +1,6 @@
 TODO:
 + index Seite kurz Beschreiben(David)
 + Change Profil Seite (Max)
-+ Missbrauch bei Eintrag melden
 + Filter Verlust datum hinzufügen
 + Beschreibung von Listenansicht entfernen
 + Status ob schon beansprucht, abgeholt oder nicht.
