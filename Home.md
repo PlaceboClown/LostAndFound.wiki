@@ -1,6 +1,5 @@
 TODO:
-+ Contrast, Farbe von allen Seiten (David)
-+ index Seite kurz Beschreiben
++ index Seite kurz Beschreiben(David)
 + Change Profil Seite (Max)
 + Missbrauch bei Eintrag melden
 + Filter Verlust datum hinzufügen
